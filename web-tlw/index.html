@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1" >
+  <title>HealthSpecialist — медична клініка</title>
+  <meta name="description" content="Сучасна медична клініка: швидка допомога, онлайн-запис, найкращі лікарі." >
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Montserrat', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'Arial', 'sans-serif'],
+          },
+          colors: {
+            'brand-text': '#3B4053',
+            'brand-primary': '#4593FF',
+            'brand-primary-hover': '#2f7ae7',
+            'brand-light': '#F2F7FF',
+          },
+          transitionDuration: {
+            '250': '250ms',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-white text-brand-text font-sans leading-normal">
+
+  <div class="frame max-w-[1360px] mx-auto my-4 px-4 sm:my-6 md:my-10 md:px-6">
+
+    <header class="header bg-brand-primary rounded-lg h-auto md:h-[90px] flex items-center" role="banner">
+      <div class="header-inner w-full max-w-[1360px] mx-auto flex flex-col md:flex-row items-center md:justify-between gap-5 p-5 md:p-0 md:px-10">
+        
+        <a class="logo flex items-center gap-3.5" href="#home" aria-label="HealthSpecialist — на головну">
+          <span class="logo-mark relative w-[34px] h-[34px]" aria-hidden="true">
+            <span class="absolute w-3 h-3 rounded-full bg-brand-light top-0 left-1/2 -translate-x-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-light top-1/2 left-0 -translate-y-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-light top-1/2 right-0 -translate-y-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-light bottom-0 left-1/2 -translate-x-1/2"></span>
+          </span>
+          <span class="logo-text text-brand-light font-bold text-[19px] tracking-[.2px]">Health<em class="font-normal not-italic opacity-95">Specialist</em></span>
+        </a>
+
+        <nav class="nav flex flex-col md:flex-row items-center gap-4 md:gap-[70px] w-full md:w-auto my-2.5 md:my-0" aria-label="Основне меню">
+          <a href="#home" class="font-medium text-[13px] text-brand-light">HOME</a>
+          <a href="about.html" class="font-medium text-[13px] text-brand-light">ABOUT</a>
+          <a href="#services" class="font-medium text-[13px] text-brand-light">SERVICES</a>
+
+          <div class="has-dropdown relative w-full md:w-auto">
+            <a href="#doctors" class="font-medium text-[13px] text-brand-light w-full flex justify-center md:justify-start" aria-haspopup="true" aria-expanded="false">DOCTORS</a>
+            
+            <ul class="dropdown md:absolute md:top-full md:left-1/2 md:-translate-x-1/2 w-full md:w-[220px] py-1.5 list-none grid gap-2 md:gap-2.5 z-50 hidden" role="menu" aria-label="Doctors list">
+              <li><a href="#doctor-1" role="menuitem" class="flex items-center justify-center h-12 w-full px-4 rounded-xl bg-brand-primary text-white text-[13px] font-semibold text-center whitespace-nowrap border border-transparent transition-all duration-150 hover:bg-white hover:text-brand-primary hover:border-brand-primary hover:-translate-y-0.5 focus-visible:bg-white focus-visible:text-brand-primary focus-visible:border-brand-primary focus-visible:-translate-y-0.5">Phillis K Vance MD</a></li>
+              <li><a href="#doctor-2" role="menuitem" class="flex items-center justify-center h-12 w-full px-4 rounded-xl bg-brand-primary text-white text-[13px] font-semibold text-center whitespace-nowrap border border-transparent transition-all duration-150 hover:bg-white hover:text-brand-primary hover:border-brand-primary hover:-translate-y-0.5 focus-visible:bg-white focus-visible:text-brand-primary focus-visible:border-brand-primary focus-visible:-translate-y-0.5">Stanley K Hudson MD</a></li>
+              <li><a href="#doctor-3" role="menuitem" class="flex items-center justify-center h-12 w-full px-4 rounded-xl bg-brand-primary text-white text-[13px] font-semibold text-center whitespace-nowrap border border-transparent transition-all duration-150 hover:bg-white hover:text-brand-primary hover:border-brand-primary hover:-translate-y-0.5 focus-visible:bg-white focus-visible:text-brand-primary focus-visible:border-brand-primary focus-visible:-translate-y-0.5">Kevin D Malone MD</a></li>
+              <li><a href="#doctor-4" role="menuitem" class="flex items-center justify-center h-12 w-full px-4 rounded-xl bg-brand-primary text-white text-[13px] font-semibold text-center whitespace-nowrap border border-transparent transition-all duration-150 hover:bg-white hover:text-brand-primary hover:border-brand-primary hover:-translate-y-0.5 focus-visible:bg-white focus-visible:text-brand-primary focus-visible:border-brand-primary focus-visible:-translate-y-0.5">Angela S Martin MD</a></li>
+            </ul>
+          </div>
+
+          <a href="#contact" class="font-medium text-[13px] text-brand-light">CONTACT</a>
+        </nav>
+
+        <div class="auth flex flex-col md:flex-row items-center gap-2.5 md:gap-6 w-full md:w-auto">
+          <a class="login font-bold text-[15px] text-brand-light w-full md:w-auto text-center" href="#login">LOG IN</a>
+          <button class="btn btn-light inline-flex items-center justify-center gap-2.5 py-2.5 px-4 rounded-md font-bold text-[15px] cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-light text-brand-primary w-full md:w-auto" type="button">SIGN UP</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero grid grid-cols-1 lg:grid-cols-[1.1fr,0.9fr] items-center gap-6 bg-white rounded-2xl p-5 md:p-10 lg:p-[60px_40px] mt-6 text-center lg:text-left" id="home" aria-label="Header hero">
+      <div class="hero-content">
+        <h1 class="text-[40px] font-bold text-brand-text mb-4">Dedicated Health<br>Care Specialists</h1>
+        <p class="font-light text-base leading-6 text-brand-text mb-6 max-w-full lg:max-w-[56ch]">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit Sed elementum dui a eros egestas, in olandit diam condimentum. Praesent ut dignissim leo. Vestibulum viverra aliquet turpis, non vehicula purus condimentum eu.<br><br>Vivamus laoreet consectetur tempor Ftiam consequat mi in magna blandit, ac maximus ligula iaculis Mauris est sapien, maximus a felis at, vehicula dapibus diam Vivamus interdum risus eu mi accumsan, nec placerat sem pellentesque.<br><br>
+        </p>
+        <button class="btn btn-primary inline-flex items-center justify-center gap-2.5 py-2.5 px-4 rounded-md font-bold text-[15px] cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-primary text-white" type="button">LEARN MORE</button>
+      </div>
+      <div class="hero-art flex justify-center lg:justify-end order-first lg:order-last" aria-hidden="true">
+        <img src="/images/image.png" alt="Ambulance illustration" class="max-w-full md:max-w-[480px] w-full h-auto">
+      </div>
+    </section>
+
+    <section class="info-cards mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 items-stretch">
+      
+      <article class="info-card flex flex-col justify-between items-center bg-brand-light rounded-lg text-center p-6 md:p-8 lg:p-10 min-h-0 lg:min-h-[340px] lg:max-h-[360px] transition-transform duration-250 ease-in-out hover:-translate-y-1">
+        <h3 class="text-lg font-bold text-brand-text mb-3.5 uppercase">EMERGENCIES</h3>
+        <p class="text-sm font-normal leading-[1.55] text-brand-text mx-auto mb-6 max-w-[260px] min-h-0 lg:min-h-[80px]">
+          In case of any medical emergency, our team is available to provide immediate and professional care.
+          Our doctors are trained to handle a wide range of urgent conditions efficiently.
+        </p>
+        <button class="btn btn-primary inline-flex items-center justify-center gap-2.5 rounded-md font-bold cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-primary text-white text-[13px] py-2.5 px-[26px] uppercase w-full max-w-[260px] lg:w-[240px]" type="button">MORE INFO</button>
+      </article>
+
+      <article class="info-card info-card--hours flex flex-col justify-between items-center bg-brand-light rounded-lg text-center p-6 md:p-8 lg:p-10 min-h-0 lg:min-h-[340px] lg:max-h-[360px] transition-transform duration-250 ease-in-out hover:-translate-y-1">
+        <h3 class="text-lg font-bold text-brand-text mb-3.5 uppercase">OPERATING HOURS</h3>
+        <div class="hours w-full max-w-[240px] mx-auto mb-5 flex-grow">
+          <div class="hours-row flex justify-between text-[13px] font-medium text-brand-text py-1.5">
+            <span>MONDAY – FRIDAY</span>
+            <span>08:00 - 18:00</span>
+          </div>
+          <div class="hours-row flex justify-between text-[13px] font-medium text-brand-text py-1.5">
+            <span>SATURDAY</span>
+            <span>10:00 - 16:00</span>
+          </div>
+          <div class="hours-row flex justify-between text-[13px] font-medium text-brand-text py-1.5">
+            <span>SUNDAY</span>
+            <span>10:00 - 14:00</span>
+          </div>
+        </div>
+        <button class="btn btn-primary inline-flex items-center justify-center gap-2.5 rounded-md font-bold cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-primary text-white text-[13px] py-2.5 px-[26px] uppercase w-full max-w-[260px] lg:w-[240px]" type="button">MAKE AN APPOINTMENT</button>
+      </article>
+
+      <article class="info-card flex flex-col justify-between items-center bg-brand-light rounded-lg text-center p-6 md:p-8 lg:p-10 min-h-0 lg:min-h-[340px] lg:max-h-[360px] transition-transform duration-250 ease-in-out hover:-translate-y-1">
+        <h3 class="text-lg font-bold text-brand-text mb-3.5 uppercase">TEST RESULTS</h3>
+        <p class="text-sm font-normal leading-[1.55] text-brand-text mx-auto mb-6 max-w-[260px] min-h-0 lg:min-h-[80px]">
+          Access your laboratory and diagnostic test results quickly and securely through our online portal.
+          We guarantee accuracy and confidentiality in every step of the process.
+        </p>
+        <button class="btn btn-primary inline-flex items-center justify-center gap-2.5 rounded-md font-bold cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-primary text-white text-[13px] py-2.5 px-[26px] uppercase w-full max-w-[260px] lg:w-[240px]" type="button">CHECK TEST</button>
+      </article>
+    </section>
+
+
+    <section class="doctors mt-14" id="doctors" aria-label="Doctors">
+      <h2 class="text-3xl md:text-[40px] font-bold text-brand-text mb-5">Doctors</h2>
+
+      <div class="doctors-scroller grid grid-flow-col auto-cols-max gap-5 overflow-x-auto pb-2 snap-x snap-mandatory focus:outline-2 focus:outline-offset-4 focus:outline-black/10" tabindex="0" aria-label="Doctors list (scrollable)">
+        
+        <article class="doctor-card relative w-[280px] md:w-[427px] snap-start" id="doctor-1">
+          <div class="doctor-card__bg h-[190px] bg-brand-light rounded-lg"></div>
+          <div class="doctor-card__body absolute inset-0 grid grid-cols-[80px,1fr] md:grid-cols-[110px,1fr] items-center gap-4 md:gap-5 px-4 md:px-5">
+            <div class="doctor-card__avatar w-20 h-20 md:w-[110px] md:h-[110px] rounded-full overflow-hidden bg-white">
+              <img src="/images/doctor1.jpg.webp" alt="Phillis K Vance, MD" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="doctor-card__text">
+              <h3 class="mb-2.5 text-lg font-semibold text-brand-text">Phillis K Vance MD</h3>
+              <div class="badge inline-block py-2.5 px-2.5 rounded-md bg-brand-text text-white text-sm font-medium">Family Medicine</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="doctor-card relative w-[280px] md:w-[427px] snap-start" id="doctor-2">
+          <div class="doctor-card__bg h-[190px] bg-brand-light rounded-lg"></div>
+          <div class="doctor-card__body absolute inset-0 grid grid-cols-[80px,1fr] md:grid-cols-[110px,1fr] items-center gap-4 md:gap-5 px-4 md:px-5">
+            <div class="doctor-card__avatar w-20 h-20 md:w-[110px] md:h-[110px] rounded-full overflow-hidden bg-white">
+              <img src="/images/doctor2.jpg.avif" alt="Stanley K Hudson, MD" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="doctor-card__text">
+              <h3 class="mb-2.5 text-lg font-semibold text-brand-text">Stanley K Hudson MD</h3>
+              <div class="badge inline-block py-2.5 px-2.5 rounded-md bg-brand-text text-white text-sm font-medium">Internal Medicine</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="doctor-card relative w-[280px] md:w-[427px] snap-start" id="doctor-3">
+          <div class="doctor-card__bg h-[190px] bg-brand-light rounded-lg"></div>
+          <div class="doctor-card__body absolute inset-0 grid grid-cols-[80px,1fr] md:grid-cols-[110px,1fr] items-center gap-4 md:gap-5 px-4 md:px-5">
+            <div class="doctor-card__avatar w-20 h-20 md:w-[110px] md:h-[110px] rounded-full overflow-hidden bg-white">
+              <img src="/images/doctor3.jpg" alt="Kevin D. Malone, MD" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="doctor-card__text">
+              <h3 class="mb-2.5 text-lg font-semibold text-brand-text">Kevin D Malone MD</h3>
+              <div class="badge inline-block py-2.5 px-2.5 rounded-md bg-brand-text text-white text-sm font-medium">Cardiology</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="doctor-card relative w-[280px] md:w-[427px] snap-start" id="doctor-4">
+          <div class="doctor-card__bg h-[190px] bg-brand-light rounded-lg"></div>
+          <div class="doctor-card__body absolute inset-0 grid grid-cols-[80px,1fr] md:grid-cols-[110px,1fr] items-center gap-4 md:gap-5 px-4 md:px-5">
+            <div class="doctor-card__avatar w-20 h-20 md:w-[110px] md:h-[110px] rounded-full overflow-hidden bg-white">
+              <img src="/images/doctor4.jpg" alt="Angela S. Martin, MD" class="w-full h-full object-cover object-top">
+            </div>
+            <div class="doctor-card__text">
+              <h3 class="mb-2.5 text-lg font-semibold text-brand-text">Angela S Martin MD</h3>
+              <div class="badge inline-block py-2.5 px-2.5 rounded-md bg-brand-text text-white text-sm font-medium">Physical Therapy</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer mt-16 bg-brand-light rounded-lg" aria-label="Footer" id="contact">
+      <div class="site-footer__inner max-w-[1360px] mx-auto p-5 md:p-[30px_20px] lg:p-[32px_40px] grid grid-cols-1 lg:grid-cols-[280px,1fr] items-start justify-items-center gap-8 lg:gap-6">
+        
+        <a class="logo footer-logo flex items-center gap-3.5" href="#home" aria-label="HealthSpecialist — to top">
+          <span class="logo-mark relative w-[34px] h-[34px]" aria-hidden="true">
+            <span class="absolute w-3 h-3 rounded-full bg-brand-primary top-0 left-1/2 -translate-x-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-primary top-1/2 left-0 -translate-y-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-primary top-1/2 right-0 -translate-y-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-primary bottom-0 left-1/2 -translate-x-1/2"></span>
+          </span>
+          <span class="logo-text text-brand-primary font-bold text-[19px] tracking-[.2px]">Health<em class="font-normal not-italic opacity-95">Specialist</em></span>
+        </a>
+
+        <div class="footer-cols grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 w-full">
+          
+          <div class="footer-col flex flex-col items-center lg:items-start">
+            <h4 class="mb-3 text-[13px] font-bold text-brand-text text-center lg:text-left">SERVICES</h4>
+            <a href="#services" class="block text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left">Family Medicine</a>
+            <a href="#services" class="block text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left">Internal Medicine</a>
+            <a href="#services" class="block text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left">Cardiology</a>
+            <a href="#services" class="block text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left">Physical Therapy</a>
+          </div>
+
+          <div class="footer-col flex flex-col items-center lg:items-start">
+            <h4 class="mb-3 text-[13px] font-bold text-brand-text text-center lg:text-left">DOCTORS</h4>
+            <a href="#doctor-1" class="block text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left">Phillis K Vance MD</a>
+            <a href="#doctor-2" class="block text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left">Stanley K Hudson MD</a>
+            <a href="#doctor-3" class="block text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left">Kevin D Malone MD</a>
+            <a href="#doctor-4" class="block text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left">Angela S Martin MD</a>
+          </div>
+
+          <div class="footer-col contact-col flex flex-col items-center lg:items-start">
+            <h4 class="mb-3 text-[13px] font-bold text-brand-text text-center lg:text-left">CONTACT</h4>
+            <a href="tel:+14041234567" class="phone-cta inline-flex items-center justify-center gap-3 h-14 px-7 bg-brand-primary text-white font-bold text-[15px] rounded-lg transition-all duration-200 ease-in-out hover:bg-brand-primary-hover hover:-translate-y-0.5">
+              <span class="phone-cta__icon" aria-hidden="true">
+                <img src="/images/phone.png" alt="" width="20" height="20" class="w-[22px] h-[22px] block object-contain brightness-0 invert">
+              </span>
+              (404)123 - 4567
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+  </div>
+  
+  <script>
+    document.querySelectorAll('.has-dropdown').forEach(w => {
+      const link = w.querySelector('a');
+      const menu = w.querySelector('.dropdown');
+      if (!link || !menu) return;
+
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const willOpen = menu.classList.contains('hidden');
+        
+        document.querySelectorAll('.has-dropdown .dropdown').forEach(m => {
+          if (m !== menu) {
+            m.classList.add('hidden'); 
+            m.previousElementSibling.setAttribute('aria-expanded', 'false');
+          }
+        });
+        
+        if (willOpen) {
+          menu.classList.remove('hidden');
+        } else {
+          menu.classList.add('hidden');
+        }
+        
+        link.setAttribute('aria-expanded', String(willOpen));
+      });
+
+      w.addEventListener('keydown', (e) => {
+        if ((e.key === 'Enter' || e.key === ' ') && document.activeElement === link) {
+          e.preventDefault();
+          const isOpen = !menu.classList.contains('hidden');
+          
+          if (isOpen) {
+            menu.classList.add('hidden');
+            link.setAttribute('aria-expanded', 'false');
+          } else {
+            menu.classList.remove('hidden');
+            link.setAttribute('aria-expanded', 'true');
+          }
+        }
+        if (e.key === 'Escape') {
+          menu.classList.add('hidden'); 
+          link.setAttribute('aria-expanded', 'false');
+          link.focus();
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!w.contains(e.target)) {
+          menu.classList.add('hidden'); 
+          link.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+  </script>
+</body>
+</html>

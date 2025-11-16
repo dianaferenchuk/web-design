@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1" >
+  <title>HealthSpecialist — Our Technology & FAQ</title>
+  <meta name="description" content="Explore HealthSpecialist's advanced medical technology and find answers to frequently asked questions about our services." >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Montserrat', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'Arial', 'sans-serif'],
+          },
+          colors: {
+            'brand-text': '#3B4053',
+            'brand-primary': '#4593FF',
+            'brand-primary-hover': '#2f7ae7',
+            'brand-light': '#F2F7FF',
+          },
+          transitionDuration: {
+            '250': '250ms',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-white text-brand-text font-sans leading-normal">
+
+  <div class="frame max-w-[1360px] mx-auto my-4 px-4 sm:my-6 md:my-10 md:px-6">
+
+    <header class="header bg-brand-primary rounded-lg h-auto md:h-[90px] flex items-center" role="banner">
+      <div class="header-inner w-full max-w-[1360px] mx-auto flex flex-col md:flex-row items-center md:justify-between gap-5 p-5 md:p-0 md:px-10">
+        
+        <a class="logo flex items-center gap-3.5" href="index.html" aria-label="HealthSpecialist — to Homepage">
+          <span class="logo-mark relative w-[34px] h-[34px]" aria-hidden="true">
+            <span class="absolute w-3 h-3 rounded-full bg-brand-light top-0 left-1/2 -translate-x-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-light top-1/2 left-0 -translate-y-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-light top-1/2 right-0 -translate-y-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-light bottom-0 left-1/2 -translate-x-1/2"></span>
+          </span>
+          <span class="logo-text text-brand-light font-bold text-[19px] tracking-[.2px]">Health<em class="font-normal not-italic opacity-95">Specialist</em></span>
+        </a>
+
+        <nav class="nav flex flex-col md:flex-row items-center gap-4 md:gap-[70px] w-full md:w-auto my-2.5 md:my-0" aria-label="Main menu">
+          <a href="index.html" class="font-medium text-[13px] text-brand-light">HOME</a>
+          <a href="about.html" class="font-medium text-[13px] text-brand-light">ABOUT</a>
+          <a href="index.html#services" class="font-medium text-[13px] text-brand-light">SERVICES</a> 
+
+          <div class="has-dropdown relative w-full md:w-auto">
+            <a href="index.html#doctors" class="font-medium text-[13px] text-brand-light w-full flex justify-center md:justify-start" aria-haspopup="true" aria-expanded="false">DOCTORS</a>
+            
+            <ul class="dropdown md:absolute md:top-full md:left-1/2 md:-translate-x-1/2 w-full md:w-[220px] py-1.5 list-none grid gap-2 md:gap-2.5 z-50 hidden" role="menu" aria-label="Doctors list">
+              <li><a href="index.html#doctor-1" role="menuitem" class="flex items-center justify-center h-12 w-full px-4 rounded-xl bg-brand-primary text-white text-[13px] font-semibold text-center whitespace-nowrap border border-transparent transition-all duration-150 hover:bg-white hover:text-brand-primary hover:border-brand-primary hover:-translate-y-0.5 focus-visible:bg-white focus-visible:text-brand-primary focus-visible:border-brand-primary focus-visible:-translate-y-0.5">Phillis K Vance MD</a></li>
+              <li><a href="index.html#doctor-2" role="menuitem" class="flex items-center justify-center h-12 w-full px-4 rounded-xl bg-brand-primary text-white text-[13px] font-semibold text-center whitespace-nowrap border border-transparent transition-all duration-150 hover:bg-white hover:text-brand-primary hover:border-brand-primary hover:-translate-y-0.5 focus-visible:bg-white focus-visible:text-brand-primary focus-visible:border-brand-primary focus-visible:-translate-y-0.5">Stanley K Hudson MD</a></li>
+              <li><a href="index.html#doctor-3" role="menuitem" class="flex items-center justify-center h-12 w-full px-4 rounded-xl bg-brand-primary text-white text-[13px] font-semibold text-center whitespace-nowrap border border-transparent transition-all duration-150 hover:bg-white hover:text-brand-primary hover:border-brand-primary hover:-translate-y-0.5 focus-visible:bg-white focus-visible:text-brand-primary focus-visible:border-brand-primary focus-visible:-translate-y-0.5">Kevin D Malone MD</a></li>
+              <li><a href="index.html#doctor-4" role="menuitem" class="flex items-center justify-center h-12 w-full px-4 rounded-xl bg-brand-primary text-white text-[13px] font-semibold text-center whitespace-nowrap border border-transparent transition-all duration-150 hover:bg-white hover:text-brand-primary hover:border-brand-primary hover:-translate-y-0.5 focus-visible:bg-white focus-visible:text-brand-primary focus-visible:border-brand-primary focus-visible:-translate-y-0.5">Angela S Martin MD</a></li>
+            </ul>
+          </div>
+
+          <a href="#contact" class="font-medium text-[13px] text-brand-light">CONTACT</a>
+        </nav>
+
+        <div class="auth flex flex-col md:flex-row items-center gap-2.5 md:gap-6 w-full md:w-auto">
+          <a class="login font-bold text-[15px] text-brand-light w-full md:w-auto text-center" href="#login">LOG IN</a>
+          <button class="btn btn-light inline-flex items-center justify-center gap-2.5 py-2.5 px-4 rounded-md font-bold text-[15px] cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-light text-brand-primary w-full md:w-auto" type="button">SIGN UP</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero about-hero grid grid-cols-1 lg:grid-cols-[1.1fr,0.9fr] items-center gap-6 bg-white rounded-2xl p-5 md:p-10 lg:p-[60px_40px] mt-6 text-center lg:text-left" id="about" aria-label="About Us & Technology">
+      <div class="hero-content">
+        <h1 class="text-[40px] font-bold text-brand-text mb-4">Our Advanced Technology<br>& Patient-First Care</h1>
+        <p class="font-light text-base leading-6 text-brand-text mb-6 max-w-full lg:max-w-[56ch]">
+          At HealthSpecialist, we are dedicated to providing cutting-edge medical care backed by the latest technology and a compassionate approach. Our investment in advanced equipment ensures precise diagnostics and effective treatments, leading to better health outcomes for our patients.<br><br>We combine clinical excellence with a warm, welcoming environment, putting your well-being at the heart of everything we do.
+        </p>
+      </div>
+      
+      <div class="hero-art flex justify-center lg:justify-end order-first lg:order-last" aria-hidden="true">
+        <img src="/images/liter.png" alt="Our clinic's advanced technology" class="max-w-full md:max-w-[480px] w-full h-auto">
+      </div>
+    </section>
+
+    <section class="info-cards mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 items-stretch" id="technology-showcase">
+      
+      <article class="info-card flex flex-col justify-between items-center bg-brand-light rounded-lg text-center p-6 md:p-8 lg:p-10 min-h-0 lg:min-h-[340px] lg:max-h-[360px] transition-transform duration-250 ease-in-out hover:-translate-y-1">
+        <div class="info-card__icon ">
+          <i class="bi bi-camera-reels-fill"></i>
+        </div>
+        <h3 class="text-lg font-bold text-brand-text mb-3.5 uppercase">HIGH-PRECISION IMAGING</h3>
+        <p class="text-sm font-normal leading-[1.55] text-brand-text mx-auto mb-6 max-w-[260px] min-h-0 lg:min-h-[80px]">
+          Our clinic is equipped with a Siemens Magnetom Vida 3T MRI, offering unparalleled clarity for detailed soft tissue and neurological scans.
+        </p>
+        <button class="btn btn-primary inline-flex items-center justify-center gap-2.5 rounded-md font-bold cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-primary text-white text-[13px] py-2.5 px-[26px] uppercase w-[240px] max-w-[260px] lg:w-[240px]" type="button">VIEW SPECS</button>
+      </article>
+
+      <article class="info-card flex flex-col justify-between items-center bg-brand-light rounded-lg text-center p-6 md:p-8 lg:p-10 min-h-0 lg:min-h-[340px] lg:max-h-[360px] transition-transform duration-250 ease-in-out hover:-translate-y-1">
+        <div class="info-card__icon ">
+          <i class="bi bi-robot"></i>
+        </div>
+        <h3 class="text-lg font-bold text-brand-text mb-3.5 uppercase">ROBOTIC-ASSISTED SURGERY</h3>
+        <p class="text-sm font-normal leading-[1.55] text-brand-text mx-auto mb-6 max-w-[260px] min-h-0 lg:min-h-[80px]">
+          We utilize the da Vinci Surgical System for minimally invasive procedures, reducing recovery times and improving patient outcomes.
+        </p>
+        <button class="btn btn-primary inline-flex items-center justify-center gap-2.5 rounded-md font-bold cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-primary text-white text-[13px] py-2.5 px-[26px] uppercase w-[240px] max-w-[260px] lg:w-[240px]" type="button">EXPLORE BENEFITS</button>
+      </article>
+
+      <article class="info-card flex flex-col justify-between items-center bg-brand-light rounded-lg text-center p-6 md:p-8 lg:p-10 min-h-0 lg:min-h-[340px] lg:max-h-[360px] transition-transform duration-250 ease-in-out hover:-translate-y-1">
+        <div class="info-card__icon ">
+          <i class="bi bi-boxes"></i>
+        </div>
+        <h3 class="text-lg font-bold text-brand-text mb-3.5 uppercase">INTEGRATED LAB SYSTEMS</h3>
+        <p class="text-sm font-normal leading-[1.55] text-brand-text mx-auto mb-6 max-w-[260px] min-h-0 lg:min-h-[80px]">
+          Our in-house laboratory uses fully automated analyzers from Roche Diagnostics for rapid and accurate blood, urine, and pathology tests.
+        </p>
+        <button class="btn btn-primary inline-flex items-center justify-center gap-2.5 rounded-md font-bold cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-primary text-white text-[13px] py-2.5 px-[26px] uppercase w-[240px] max-w-[260px] lg:w-[240px]" type="button">LEARN MORE</button>
+      </article>
+
+       <article class="info-card flex flex-col justify-between items-center bg-brand-light rounded-lg text-center p-6 md:p-8 lg:p-10 min-h-0 lg:min-h-[340px] lg:max-h-[360px] transition-transform duration-250 ease-in-out hover:-translate-y-1">
+        <div class="info-card__icon ">
+          <i class="bi bi-activity"></i>
+        </div>
+        <h3 class="text-lg font-bold text-brand-text mb-3.5 uppercase">ADVANCED CARDIAC MONITORING</h3>
+        <p class="text-sm font-normal leading-[1.55] text-brand-text mx-auto mb-6 max-w-[260px] min-h-0 lg:min-h-[80px]">
+          Featuring Philips IntelliVue patient monitors, we provide continuous, real-time cardiac and vital sign surveillance for critical care.
+        </p>
+        <button class="btn btn-primary inline-flex items-center justify-center gap-2.5 rounded-md font-bold cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-primary text-white text-[13px] py-2.5 px-[26px] uppercase w-[240px] max-w-[260px] lg:w-[240px]" type="button">DETAILS</button>
+      </article>
+
+      <article class="info-card flex flex-col justify-between items-center bg-brand-light rounded-lg text-center p-6 md:p-8 lg:p-10 min-h-0 lg:min-h-[340px] lg:max-h-[360px] transition-transform duration-250 ease-in-out hover:-translate-y-1">
+        <div class="info-card__icon ">
+          <i class="bi bi-person-walking"></i>
+        </div>
+        <h3 class="text-lg font-bold text-brand-text mb-3.5 uppercase">MODERN REHABILITATION</h3>
+        <p class="text-sm font-normal leading-[1.55] text-brand-text mx-auto mb-6 max-w-[260px] min-h-0 lg:min-h-[80px]">
+          Our physical therapy department employs Bioness L300 Go for functional electrical stimulation, aiding neurological rehabilitation.
+        </p>
+        <button class="btn btn-primary inline-flex items-center justify-center gap-2.5 rounded-md font-bold cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-primary text-white text-[13px] py-2.5 px-[26px] uppercase w-[240px] max-w-[260px] lg:w-[240px]" type="button">OUR PROGRAMS</button>
+      </article>
+
+      <article class="info-card flex flex-col justify-between items-center bg-brand-light rounded-lg text-center p-6 md:p-8 lg:p-10 min-h-0 lg:min-h-[340px] lg:max-h-[360px] transition-transform duration-250 ease-in-out hover:-translate-y-1">
+        <div class="info-card__icon ">
+          <i class="bi bi-shield-lock-fill"></i>
+        </div>
+        <h3 class="text-lg font-bold text-brand-text mb-3.5 uppercase">SECURE DIGITAL RECORDS</h3>
+        <p class="text-sm font-normal leading-[1.55] text-brand-text mx-auto mb-6 max-w-[260px] min-h-0 lg:min-h-[80px]">
+          We use Epic Systems EHR for comprehensive, secure, and accessible digital patient records, enhancing coordinated care and privacy.
+        </p>
+        <button class="btn btn-primary inline-flex items-center justify-center gap-2.5 rounded-md font-bold cursor-pointer border-0 transition-transform duration-200 ease-in-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5 bg-brand-primary text-white text-[13px] py-2.5 px-[26px] uppercase w-[240px] max-w-[260px] lg:w-[240px]" type="button">PATIENT PORTAL</button>
+      </article>
+    </section>
+
+    <section class="mt-14 p-10 bg-brand-light rounded-[10px]" id="faq">
+      <h2 class="text-3xl md:text-[40px] font-bold text-brand-text mb-7 text-center">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        
+        <div class="faq-item bg-white rounded-lg mb-[15px] shadow-[0_2px_5px_rgba(0,0,0,0.05)] overflow-hidden">
+      <button class="faq-question block w-full p-5 text-lg font-semibold text-brand-text text-left border-none bg-none cursor-pointer relative">
+            <span class="pr-8">What are your clinic's operating hours?</span>
+            <i class="faq-icon bi bi-plus-lg absolute right-5 top-1/2 -translate-y-1/2 text-2xl transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-out">
+            <p class="text-base text-gray-700 px-5 pt-2 pb-5">Our main clinic operates Monday to Friday from 8:00 AM to 6:00 PM, Saturday from 10:00 AM to 4:00 PM, and Sunday from 10:00 AM to 2:00 PM. Emergency services are available 24/7.</p>
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-lg mb-4 shadow-[0_2px_5px_rgba(0,0,0,0.05)] overflow-hidden">
+          <button class="faq-question block w-full p-5 text-lg font-semibold text-brand-text text-left border-none bg-none cursor-pointer relative">
+            <span class="pr-8">How can I book an appointment?</span>
+            <i class="faq-icon bi bi-plus-lg absolute right-5 top-1/2 -translate-y-1/2 text-2xl transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-out">
+            <p class="text-base text-gray-700 px-5 pt-2 pb-5">You can book an appointment online through our patient portal, by calling us at (404)123-4567, or by visiting our reception desk during operating hours.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item bg-white rounded-lg mb-4 shadow-[0_2px_5px_rgba(0,0,0,0.05)] overflow-hidden">
+          <button class="faq-question block w-full p-5 text-lg font-semibold text-brand-text text-left border-none bg-none cursor-pointer relative">
+            <span class="pr-8">Do you accept my insurance?</span>
+            <i class="faq-icon bi bi-plus-lg absolute right-5 top-1/2 -translate-y-1/2 text-2xl transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-out">
+            <p class="text-base text-gray-700 px-5 pt-2 pb-5">We accept a wide range of insurance plans. Please contact our billing department or check our website's "Insurance" section for a full list of accepted providers.</p>
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-lg mb-4 shadow-[0_2px_5px_rgba(0,0,0,0.05)] overflow-hidden">
+          <button class="faq-question block w-full p-5 text-lg font-semibold text-brand-text text-left border-none bg-none cursor-pointer relative">
+            <span class="pr-8">What should I bring to my first appointment?</span>
+            <i class="faq-icon bi bi-plus-lg absolute right-5 top-1/2 -translate-y-1/2 text-2xl transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-out">
+            <p class="text-base text-gray-700 px-5 pt-2 pb-5">Please bring your identification, insurance card, a list of current medications, and any relevant past medical records or test results.</p>
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-lg mb-4 shadow-[0_2px_5px_rgba(0,0,0,0.05)] overflow-hidden">
+          <button class="faq-question block w-full p-5 text-lg font-semibold text-brand-text text-left border-none bg-none cursor-pointer relative">
+            <span class="pr-8">How do I access my test results?</span>
+            <i class="faq-icon bi bi-plus-lg absolute right-5 top-1/2 -translate-y-1/2 text-2xl transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-out">
+            <p class="text-base text-gray-700 px-5 pt-2 pb-5">Test results are securely uploaded to your patient portal as soon as they are reviewed by your doctor. You will receive a notification when they are available.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="site-footer mt-16 bg-brand-light rounded-lg" aria-label="Footer" id="contact">
+      <div class="site-footer__inner max-w-[1360px] mx-auto p-5 md:p-[30px_20px] lg:p-[32px_40px] grid grid-cols-1 lg:grid-cols-[280px,1fr] items-start justify-items-center gap-8 lg:gap-6">
+        
+        <a class="logo footer-logo flex items-center gap-3.5" href="index.html" aria-label="HealthSpecialist — to top">
+          <span class="logo-mark relative w-[34px] h-[34px]" aria-hidden="true">
+            <span class="absolute w-3 h-3 rounded-full bg-brand-primary top-0 left-1/2 -translate-x-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-primary top-1/2 left-0 -translate-y-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-primary top-1/2 right-0 -translate-y-1/2"></span>
+            <span class="absolute w-3 h-3 rounded-full bg-brand-primary bottom-0 left-1/2 -translate-x-1/2"></span>
+          </span>
+          <span class="logo-text text-brand-primary font-bold text-[19px] tracking-[.2px]">Health<em class="font-normal not-italic opacity-95">Specialist</em></span>
+        </a>
+
+        <div class="footer-cols grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 w-full">
+          
+          <div class="footer-col flex flex-col items-center lg:items-start">
+            <h4 class="mb-3 text-[13px] font-bold text-brand-text text-center lg:text-left">SERVICES</h4>
+            <a href="index.html#services" class="flex items-center gap-2 text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left"><i class="bi bi-people"></i> Family Medicine</a>
+            <a href="index.html#services" class="flex items-center gap-2 text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left"><i class="bi bi-person-badge"></i> Internal Medicine</a>
+            <a href="index.html#services" class="flex items-center gap-2 text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left"><i class="bi bi-heart"></i> Cardiology</a>
+            <a href="index.html#services" class="flex items-center gap-2 text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left"><i class="bi bi-person-walking"></i> Physical Therapy</a>
+          </div>
+
+          <div class="footer-col flex flex-col items-center lg:items-start">
+            <h4 class="mb-3 text-[13px] font-bold text-brand-text text-center lg:text-left">DOCTORS</h4>
+            <a href="index.html#doctor-1" class="flex items-center gap-2 text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left"><i class="bi bi-person"></i> Phillis K Vance MD</a>
+            <a href="index.html#doctor-2" class="flex items-center gap-2 text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left"><i class="bi bi-person"></i> Stanley K Hudson MD</a>
+            <a href="index.html#doctor-3" class="flex items-center gap-2 text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left"><i class="bi bi-person"></i> Kevin D Malone MD</a>
+            <a href="index.html#doctor-4" class="flex items-center gap-2 text-[10px] font-medium text-brand-text mb-2 text-center lg:text-left"><i class="bi bi-person"></i> Angela S Martin MD</a>
+          </div>
+
+          <div class="footer-col contact-col flex flex-col items-center lg:items-start">
+            <h4 class="mb-3 text-[13px] font-bold text-brand-text text-center lg:text-left">CONTACT</h4>
+            <a href="tel:+14041234567" class="phone-cta inline-flex items-center justify-center gap-3 h-14 px-7 bg-brand-primary text-white font-bold text-[15px] rounded-lg transition-all duration-200 ease-in-out hover:bg-brand-primary-hover hover:-translate-y-0.5">
+              <span class="phone-cta__icon" aria-hidden="true">
+                <img src="/images/phone.png" alt="" width="20" height="20" class="w-[22px] h-[22px] block object-contain brightness-0 invert">
+              </span>
+              (404)123 - 4567
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  
+  <script>
+    
+    document.querySelectorAll('.has-dropdown').forEach(w => {
+      const link = w.querySelector('a');
+      const menu = w.querySelector('.dropdown');
+      if (!link || !menu) return;
+
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        
+        const willOpen = menu.classList.contains('hidden');
+        
+        document.querySelectorAll('.has-dropdown .dropdown').forEach(m => {
+          if (m !== menu) {
+            m.classList.add('hidden'); 
+            m.previousElementSibling.setAttribute('aria-expanded', 'false');
+          }
+        });
+        
+        if (willOpen) {
+          menu.classList.remove('hidden');
+        } else {
+          menu.classList.add('hidden');
+        }
+        
+        link.setAttribute('aria-expanded', String(willOpen));
+      });
+
+      w.addEventListener('keydown', (e) => {
+        if ((e.key === 'Enter' || e.key === ' ') && document.activeElement === link) {
+          e.preventDefault();
+          const isOpen = !menu.classList.contains('hidden');
+          
+          if (isOpen) {
+            menu.classList.add('hidden');
+            link.setAttribute('aria-expanded', 'false');
+          } else {
+            menu.classList.remove('hidden');
+            link.setAttribute('aria-expanded', 'true');
+          }
+        }
+        if (e.key === 'Escape') {
+          menu.classList.add('hidden');
+          link.setAttribute('aria-expanded', 'false');
+          link.focus();
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!w.contains(e.target)) {
+          menu.classList.add('hidden');
+          link.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => {
+        const faqItem = button.closest('.faq-item');
+        const answer = faqItem.querySelector('.faq-answer');
+        const icon = button.querySelector('.faq-icon');
+        
+        const isActive = button.classList.contains('active');
+
+        document.querySelectorAll('.faq-item').forEach(item => {
+          if (item !== faqItem) {
+            const otherButton = item.querySelector('.faq-question');
+            const otherAnswer = item.querySelector('.faq-answer');
+            const otherIcon = otherButton.querySelector('.faq-icon');
+
+            otherButton.classList.remove('active');
+            otherButton.setAttribute('aria-expanded', 'false');
+            otherAnswer.style.maxHeight = null;
+            if (otherIcon) {
+              otherIcon.classList.remove('bi-dash-lg');
+              otherIcon.classList.add('bi-plus-lg');
+            }
+          }
+        });
+
+        button.classList.toggle('active');
+        
+        if (isActive) {
+          button.setAttribute('aria-expanded', 'false');
+          answer.style.maxHeight = null;
+          if (icon) {
+            icon.classList.remove('bi-dash-lg');
+            icon.classList.add('bi-plus-lg');
+          }
+        } else {
+          button.setAttribute('aria-expanded', 'true');
+          answer.style.maxHeight = answer.scrollHeight + "px";
+          if (icon) {
+            icon.classList.add('bi-dash-lg');
+            icon.classList.remove('bi-plus-lg');
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>
